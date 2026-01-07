@@ -14,9 +14,9 @@ export class SliderComponent {
     {
       backgroundImage: 'assets/img/slider2.jpg',
       title: 'Comprehensive',
-      subtitle: 'Healthcare Solutions',
+      subtitle: 'Comprehensive Fitness Solutions',
       description:
-        'Experience the best in medical care, tailored to meet your individual needs. We are committed to your well-being.',
+        'Experience a smarter way to train with programs designed to match your goals. We are committed to helping you stay strong, healthy, and consistent..',
       buttons: [
         { text: 'Get Appointment', link: '/appointment' },
         { text: 'Learn More', link: '/appointment', isPrimary: true },
